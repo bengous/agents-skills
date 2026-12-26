@@ -51,7 +51,7 @@ triggered.
 - Pure server cache (use TanStack Query or SWR; their internal FSM is enough)
 - Stateless pure transformations
 - Existing code whose states already contradict each other across components:
-  run the `state-audit` skill first; it hands its target back here
+  recover the states it already has from its writes and reads first
 
 ## Output contract
 
@@ -113,8 +113,7 @@ Before implementing a machine with more than a few states, parallel regions, or
 several processes, write its rules as invariants and check them on the model:
 a breadth-first walk over the transition function for one finite machine,
 `xstate/graph` when the machine is already XState, Quint when several processes
-interleave. Templates and pitfalls live in the `state-audit` skill,
-`references/verify.md`.
+interleave. Templates and pitfalls: `references/verify.md`.
 
 ## Pick an implementation
 

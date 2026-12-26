@@ -42,7 +42,7 @@ In those cases, say what to do instead and stop.
 6. Name skipped areas and why they should not receive premium attention now.
 7. If the recommendation is to spend premium tokens, end with the Handoff Seed block from the Output section for a future `$premium-handoff` invocation; otherwise name the evidence that would change the recommendation and stop.
 
-Use `swarm-research` only when the evidence pass clearly splits into independent read-only questions. Own the final ranking yourself.
+Use parallel read-only research agents only when the evidence pass clearly splits into independent read-only questions. Own the final ranking yourself.
 
 ## Scoring
 
