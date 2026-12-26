@@ -2,7 +2,7 @@
 
 CLI to drive and visually inspect native GUI apps (Iced, egui, GTK, winit…)
 on Hyprland without touching the user's desktop. Companion binary of the
-`hyprpilot` skill (`../../hyprpilot/SKILL.md`).
+`hyprpilot` skill (`../../archive/hyprpilot/SKILL.md`).
 
 The app's window is parked on a dedicated headless output; keys go through
 the `sendshortcut` dispatcher (by window address, no focus), clicks through a

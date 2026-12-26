@@ -21,7 +21,7 @@ Two costs, always counted apart: **wall time** to feedback (the critical path of
 
 ## Delegation
 
-- Independent research questions run in parallel read-only research subagents (`swarm-research` when installed).
+- Independent research questions run in parallel read-only research subagents.
 - Changes that live in another repository (shared workflows, runner config) go to an agent session in that repository when the harness can start one; otherwise list them for the user.
 - Measurements you will compare stay inline, on one machine under one load.
 

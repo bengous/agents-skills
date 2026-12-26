@@ -109,7 +109,7 @@ fn usage() -> String {
         "",
         "Examples:",
         "  skills-tools validate frontmatter",
-        "  skills-tools validate frontmatter content-architect/SKILL.md",
+        "  skills-tools validate frontmatter state-machine/SKILL.md",
     ]
     .join("\n")
 }
